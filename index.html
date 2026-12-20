@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://kit.fontawesome.com/4f7d25aa36.js" crossorigin="anonymous"></script>
+    <title>Clone Spotify</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<div class="container">
+<nav class="sidebar">
+    <div class="nav-logo">
+   <i class="fa-solid fa-music"></i>
+    </div>
+    <div class="nav-library">
+        <i class="fa-solid fa-book"></i>
+        <p>Sua biblioteca +</p>
+    </div>
+    <div class="nav-playlist">
+       <h5>Crie sua primeira playlist</h5> 
+       <p>É facil,vamos te ajudar</p>
+       <button>CRIAR PLAYLIST</button>
+    </div>
+    <div class="nav-podcast"> 
+        <h5>Que tal seguir um Podcast? </h5>
+        <p>Avisaremos você sobre nossos episodios</p>
+        <button>EXPLORE PODCAST</button>
+    </div>
+    <div class="nav-footer">
+<a href="#">Legal</a>
+<a href="#">Centro de Privacidade</a>
+<a href="#">Politica de Privacidade</a>
+<a href="#">Cookies</a>
+<a href="#">Sobre anúncios</a>
+<a href="#">Acessibilidade</a>
+
+    </div>
+    <button class="nav-lang-button">
+        <i class="fa-solid fa-globe"></i>
+        Português do Brasil
+    </button>
+</nav>
+<main>
+    <header class="search-bar">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input id="search-input" placeholder="O que você quer ouvir?" type="search" aria-label="Pesquisar artistas e albums">
+        <button class="clear-search" type="button" aria-label="Limpar pesquisa" hidden>
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+    </header>
+<section class="content">
+    <h2>Artistas Populares</h2>
+    <div class="artists-grid" aria-live="polite"></div>
+
+    <h2>Albuns Populares</h2>
+     <div class="albums-grid" aria-live="polite"></div>
+</section>
+
+</main>
+</div>
+<div class="banner">
+<div>
+
+    <h2>Testar Premium de graça</h2>
+    <P> Inscreva-se para curtir músicas ilimitadas só com alguns anúncios</P>
+</div>
+<button id="premium-button">Inscreva-se gratis</button>
+
+
+</div>
+</body>
+<script src="script.js"></script>
+</html>
